@@ -1,4 +1,4 @@
-import { store, salvar, remover } from './store.js'
+import { store, salvar, remover } from './src/redux/store.js'
 import assert from 'node:assert/strict'
 const item = {id:1, nome:'Eva Reis', telefone:'1111111111', email:'eva@example.org'}
 store.dispatch(salvar(item))
